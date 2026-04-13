@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-env-cost-estimator"
+version = "0.1.0"
+description = "A utility that monitors local development resource usage and estimates equivalent cloud infrastructure costs to optimize team spend."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "psutil", "json", "requests"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-env-cost-estimator"
